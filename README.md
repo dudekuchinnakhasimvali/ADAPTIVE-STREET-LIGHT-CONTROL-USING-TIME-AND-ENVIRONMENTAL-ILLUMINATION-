@@ -15,7 +15,6 @@ This project implements a hybrid **Adaptive Street Light Control System** on an 
 ---
 
 ## 2. Block Diagram & Workflow
-### Block Diagram
 *(Upload your block diagram image to `Adaptive Street Light Control Diagram (1).png`
 
 ### Operational Workflow
@@ -31,7 +30,7 @@ This project implements a hybrid **Adaptive Street Light Control System** on an 
 ---
 
 ## 3. Hardware & Software Requirements
-### Hardware Components
+### hardware ###
 * **Microcontroller:** NXP LPC2148 / LPC2138 ARM7TDMI-S (32-bit, `12 MHz` crystal oscillator)
 * **Light Sensor:** LDR with $10\text{ k}\Omega$ voltage-divider resistor connected to `P0.28` (`AD0.1`)
 * **Display:** `16x2` Alphanumeric LCD (`D0–D7` on `P0.8–P0.15`, `RS`/`RW`/`EN` on `P0.16–P0.18`)
@@ -60,7 +59,7 @@ This project implements a hybrid **Adaptive Street Light Control System** on an 
 ---
 
 ## 5. Complete Source Code
-All modular `.c`, `.h`, and `_defines.h` source files are located in the [`/Streetlightcode`](./Streetlightcode) directory.
+All modular `.c`, `.h`, and `_defines.h` source files are located in the directory.
 
 ---
 
